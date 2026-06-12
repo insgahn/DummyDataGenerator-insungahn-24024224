@@ -1,0 +1,162 @@
+[
+  {
+    "orderId": "ORD-20260612-0001",
+    "sampleId": "S-006",
+    "customerName": "LG이노텍",
+    "quantity": 450,
+    "status": "REJECTED",
+    "createdAt": "20260612-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0002",
+    "sampleId": "S-008",
+    "customerName": "SK하이닉스",
+    "quantity": 450,
+    "status": "REJECTED",
+    "createdAt": "20260520-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0003",
+    "sampleId": "S-008",
+    "customerName": "DB하이텍",
+    "quantity": 350,
+    "status": "CONFIRMED",
+    "createdAt": "20260517-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0004",
+    "sampleId": "S-006",
+    "customerName": "DB하이텍",
+    "quantity": 50,
+    "status": "RELEASED",
+    "createdAt": "20260514-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0005",
+    "sampleId": "S-008",
+    "customerName": "삼성전자 파운드리",
+    "quantity": 350,
+    "status": "RELEASED",
+    "createdAt": "20260520-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0006",
+    "sampleId": "S-008",
+    "customerName": "DB하이텍",
+    "quantity": 450,
+    "status": "CONFIRMED",
+    "createdAt": "20260606-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0007",
+    "sampleId": "S-005",
+    "customerName": "SK하이닉스",
+    "quantity": 50,
+    "status": "RESERVED",
+    "createdAt": "20260526-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0008",
+    "sampleId": "S-003",
+    "customerName": "삼성전자 파운드리",
+    "quantity": 200,
+    "status": "RELEASED",
+    "createdAt": "20260519-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0009",
+    "sampleId": "S-007",
+    "customerName": "연세대 반도체연구소",
+    "quantity": 200,
+    "status": "CONFIRMED",
+    "createdAt": "20260607-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0010",
+    "sampleId": "S-001",
+    "customerName": "POSTECH 나노연구실",
+    "quantity": 300,
+    "status": "CONFIRMED",
+    "createdAt": "20260530-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0011",
+    "sampleId": "S-003",
+    "customerName": "삼성전자 파운드리",
+    "quantity": 450,
+    "status": "PRODUCING",
+    "createdAt": "20260523-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0012",
+    "sampleId": "S-007",
+    "customerName": "한화시스템",
+    "quantity": 500,
+    "status": "PRODUCING",
+    "createdAt": "20260609-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0013",
+    "sampleId": "S-004",
+    "customerName": "POSTECH 나노연구실",
+    "quantity": 150,
+    "status": "PRODUCING",
+    "createdAt": "20260529-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0014",
+    "sampleId": "S-005",
+    "customerName": "POSTECH 나노연구실",
+    "quantity": 500,
+    "status": "RESERVED",
+    "createdAt": "20260603-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0015",
+    "sampleId": "S-003",
+    "customerName": "삼성전자 파운드리",
+    "quantity": 200,
+    "status": "REJECTED",
+    "createdAt": "20260530-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0016",
+    "sampleId": "S-006",
+    "customerName": "DB하이텍",
+    "quantity": 50,
+    "status": "RESERVED",
+    "createdAt": "20260609-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0017",
+    "sampleId": "S-004",
+    "customerName": "한국전자기술연구원",
+    "quantity": 200,
+    "status": "CONFIRMED",
+    "createdAt": "20260605-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0018",
+    "sampleId": "S-001",
+    "customerName": "POSTECH 나노연구실",
+    "quantity": 250,
+    "status": "RELEASED",
+    "createdAt": "20260524-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0019",
+    "sampleId": "S-003",
+    "customerName": "연세대 반도체연구소",
+    "quantity": 200,
+    "status": "RESERVED",
+    "createdAt": "20260514-102157"
+  },
+  {
+    "orderId": "ORD-20260612-0020",
+    "sampleId": "S-008",
+    "customerName": "POSTECH 나노연구실",
+    "quantity": 350,
+    "status": "PRODUCING",
+    "createdAt": "20260515-102157"
+  }
+]
